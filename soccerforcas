@@ -1,0 +1,25 @@
+echo "# soccerforcas.github.io" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/aidan-c5/soccerforcas.github.io.git
+git push -u origin main
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Soccer for CAS</title>
+</head>
+<body>
+<h1>Our Mission/About the site</h1>
+<p>This website was built by two IB students in Colorado in the United States. 
+We both love soccer/football and wanted to use our CAS Project as an opportunity to teach people in our community about the sport.
+A CAS Project is something every IB senior must do to graduate, and it must be collaborative. For this reason, we decided to work together 
+towards the common goal of educating our commmunity on the sport we love, while simultaneously developing relevant skills related to 
+technology that could likley be applicable in our futures.</p>
+<video width="700" height="360" controls>
+  <source src="soccervideo_positions.mp4" type="video/mp4">
+  Your browser doesn not support the video tag.
+</video>
+</body>
+</html>
